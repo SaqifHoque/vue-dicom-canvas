@@ -9,8 +9,8 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "dwv": "0.36.4",
-    "vue": "3.5.46",
+    "dwv": "0.37.0",
+    "vue": "3.5.47",
     "vue-dicom-canvas": "npm:@saqif/vue-dicom-canvas@2.0.1"
   },
   "devDependencies": {
